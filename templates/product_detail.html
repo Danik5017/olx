@@ -100,8 +100,8 @@
                             {{ listing.seller.first_name|default:listing.seller.username }}
                         </div>
                         <div class="text-muted" style="font-size: 12px;">на OLX з {{ listing.seller.profile.created_at|date:"M Y" }}</div>
-                        <div class="text-warning small mt-1">
-                            <i class="bi bi-star-fill"></i> {{ listing.seller.profile.average_rating }} / 5.0
+                        <div class="text-muted small mt-1">
+                                <i class="bi bi-star"></i> Ще немає відгуків
                         </div>
                     </div>
                 </a>
