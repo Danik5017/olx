@@ -19,10 +19,10 @@
                 <h2 class="h4 fw-bold m-0" style="color: var(--olx-brand);">{{ target_user.username }}</h2>
                 <p class="text-muted small">На OLX з {{ target_user.profile.created_at|date:"M Y" }}</p>
                 
-                <div class="text-warning mb-3">
-                    <i class="bi bi-star-fill"></i> Рейтинг: {{ target_user.profile.average_rating }} / 5.0
+                <div class="text-muted small mb-3">
+                    <i class="bi bi-star"></i> Ще немає відгуків
                 </div>
-            </div>
+
 
             <div class="text-start border-top pt-3 mb-4">
                 <p class="mb-2"><strong><i class="bi bi-telephone"></i> Телефон:</strong> {{ target_user.profile.phone_number|default:"Не вказано" }}</p>
