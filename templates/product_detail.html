@@ -9,7 +9,7 @@
         <div class="d-flex flex-column gap-3">
             
             <!-- Слайдер фотографій (Bootstrap Carousel) -->
-            <div id="listingCarousel" class="carousel slide card border-0 shadow-sm bg-black overflow-hidden" data-bs-ride="carousel" style="height: 450px; border-radius: 4px;">
+            <div id="listingCarousel" class="carousel carousel-dark slide card border-0 shadow-sm bg-white overflow-hidden" data-bs-ride="carousel" style="height: 450px; border-radius: 4px;">
                 <div class="carousel-inner h-100">
                     {% for img in listing.images.all %}
                     <div class="carousel-item h-100 {% if img.is_main or forloop.first and not listing.images.filter.is_main %}active{% endif %}">
